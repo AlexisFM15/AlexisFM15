@@ -68,14 +68,6 @@ Estoy enfocado en **aportar valor real**, construir soluciones escalables y segu
 
 ---
 
-## 📊 Estadísticas de GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AlexisFM15&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AlexisFM15&layout=compact&theme=tokyonight)
-
----
-
 ## 📫 Contacto
 
 - 📧 Correo: **maximoalexisflorianmatos@gmail.com**  

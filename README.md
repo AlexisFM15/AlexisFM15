@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Máximo Florián
 
-💻 Desarrollador Full Stack en formación | Apasionado por la tecnología 🚀
+💻 Desarrollador Full Stack | Apasionado por la tecnología 🚀
 
 ---
 
